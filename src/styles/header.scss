@@ -1,0 +1,97 @@
+.navbar-section {
+    .nav-item {
+        margin: 0 10px;
+
+        .nav-link {
+            color: #596E7F;
+            transition: color 0.5s ease;
+
+            &.active {
+                color: #00A69C;
+
+                &::before {
+                    width: 100%;
+                }
+
+                // &+.dropdown-menu{
+
+                // }
+            }
+
+            &::before {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0;
+                height: 2px;
+                background-color: #00A69C;
+                transition: width 0.5s ease;
+            }
+
+            &:hover::before {
+                width: 100%;
+            }
+
+            &:hover {
+                color: #00A69C;
+            }
+
+
+        }
+
+
+        .nav-link.dropdown-toggle::after {
+            border: none;
+            // background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000000' stroke-linecap='round' stroke-linejoin='round'><path d='M2 5L8 11L14 5'/></svg>");
+            content: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000000' stroke-linecap='round' stroke-linejoin='round'><path d='M2 5L8 11L14 5'/></svg>");
+            width: 15px;
+            vertical-align: middle;
+        }
+
+        .nav-link.active.dropdown-toggle::after {
+            // border: none;
+            // background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000000' stroke-linecap='round' stroke-linejoin='round'><path d='M2 5L8 11L14 5'/></svg>");
+            content: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2300A69C' stroke-linecap='round' stroke-linejoin='round'><path d='M2 5L8 11L14 5'/></svg>");
+            // width: 15px;
+            // vertical-align: middle;
+        }
+
+        .dropdown-item {
+            &:active {
+                background-color: #DBF0EF;
+                color: black;
+
+            }
+
+            &.active {
+                background-color: #00A69C;
+
+            }
+        }
+
+    }
+
+    .navbar-nav .dropdown-menu {
+        position: absolute;
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .navbar-section {
+        .nav-item {
+            .nav-link {
+                &.active {
+                    &::before {
+                        width: 100px;
+                    }
+                }
+
+                &:hover::before {
+                    width: 100px;
+                }
+            }
+        }
+    }
+}

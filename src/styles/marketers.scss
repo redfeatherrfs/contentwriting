@@ -1,0 +1,135 @@
+.marketers-page {
+    .craft-story-section {
+        h2 {
+            width: 55%;
+            font-size: 36px;
+            margin: 0 auto 30px;
+        }
+
+        p {
+            width: 60%;
+            margin: auto;
+        }
+
+        h5 {
+            font-size: 18px;
+        }
+    }
+
+    .reliability-section {
+        .right-column {
+            background-position: top;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100%;
+        }
+
+        .left-column {
+            background-color: #00A69C;
+            padding: 40px 0 20px 50px;
+            height: 100%;
+        }
+
+        h2 {
+            font-size: 30px;
+        }
+
+        .tabs-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 20px;
+            max-width: 500px;
+
+            .tabs {
+                display: flex;
+                flex-direction: column;
+                transition: all .5s linear;
+
+                .tab-button {
+                    font-size: 18px;
+                    font-weight: bold;
+                    color: rgba(255, 255, 255, .7);
+                    background: none;
+                    border: none;
+                    text-align: left;
+                    cursor: pointer;
+                    padding: 5px 0;
+                    transition: color 0.5s linear, border-color .5s linear;
+                    border-left: 2px solid rgba(255, 255, 255, .7);
+                    padding-left: 15px;
+
+                    &.active {
+                        color: white;
+                        border-left-color: white;
+
+                    }
+
+                    &:not(.active) {
+                        margin-bottom: 20px;
+                    }
+                }
+
+                .tab-content {
+                    padding-left: 15px;
+                    border-left: 2px solid white;
+                    margin-bottom: 20px;
+                    transition: color 0.5s linear, border-color .5s linear, all .5s linear;
+
+                    .tab-description {
+                        font-size: 16px;
+                        line-height: 1.5;
+                        margin: 0;
+                    }
+                }
+
+                .custom-btn-primary-outline:hover {
+                    border: 1px solid white;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .marketers-page {
+        .craft-story-section {
+            h2 {
+                width: 100%;
+                margin: 0 auto 20px;
+            }
+
+            p {
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .marketers-page {
+        .craft-story-section {
+            h2 {
+                font-size: 30px;
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .marketers-page {
+        .reliability-section {
+            h2 {
+                font-size: 22px;
+            }
+
+            .left-column {
+                padding: 20px 10px;
+            }
+        }
+    }
+}

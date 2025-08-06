@@ -1,0 +1,32 @@
+.content-creation-section {
+    .main-container {
+        margin-top: 30px;
+
+        // .box-1 {
+        //     margin-right: 30px;
+        // }
+
+        // .box-2 { 
+        //     margin: 0 15px;
+        // }
+
+        // .box-3 {
+        //     margin-left: 30px;
+        // }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .content-creation-section {
+        .main-container {
+            margin-top: 30px;
+
+            .box {
+                h4 {
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+}

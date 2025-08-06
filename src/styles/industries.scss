@@ -1,0 +1,147 @@
+.industries-page {
+    .industries-section {
+        .box {
+            box-shadow: 0 0 13px -1px rgba(0, 0, 0, .15);
+            border-radius: 14px;
+            height: 100%;
+            padding: 30px;
+
+            h2 {
+                font-size: 28px;
+            }
+        }
+
+        // .box-1,
+        // .box-5 {
+        //     margin-right: 20px;
+        //     margin-bottom: 30px;
+        // }
+
+        // .box-9 {
+        //     margin-right: 20px;
+        // }
+
+        // .box-2,
+        // .box-3,
+        // .box-6,
+        // .box-7 {
+        //     margin: 0 20px 30px;
+        // }
+
+        // .box-10,
+        // .box-11 {
+        //     margin: 0 20px;
+        // }
+
+        // .box-4,
+        // .box-8 {
+        //     margin-left: 20px;
+        //     margin-bottom: 30px;
+        // }
+
+        // .box-12 {
+        //     margin-left: 20px;
+        // }
+    }
+
+    .mastering-content-writing-section {
+        background-color: #596E7F;
+
+        h2 {
+            font-size: 24px;
+        }
+
+        .right-column {
+            height: 116%;
+            top: -40px;
+            position: absolute;
+            width: -webkit-fill-available;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+
+            .border {
+                margin-left: -30px;
+                padding: 40px 70px;
+                width: max-content;
+            }
+
+            ul {
+                li {
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .industries-page {
+        .mastering-content-writing-section {
+            .right-column {
+                height: 110%;
+                top: -30px;
+
+                .border {
+                    padding: 30px 0 30px 50px;
+                    width: 104%;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .industries-page {
+        .industries-section {
+            .box {
+                h2 {
+                    font-size: 21px;
+                }
+            }
+        }
+
+        .mastering-content-writing-section {
+            .right-column {
+                position: static;
+
+                .border {
+                    padding: 30px 0 30px 50px;
+                    width: 100%;
+                    margin-left: -30px;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .industries-page {
+        .industries-section {
+            .box {
+                padding: 20px;
+
+                h2 {
+                    font-size: 15px;
+                }
+            }
+        }
+
+        .mastering-content-writing-section {
+            background-color: #596E7F;
+
+            .right-column {
+                height: 105%;
+
+                .border {
+                    padding: 15px 0 15px 20px;
+                    width: 100%;
+                    margin-left: -10px;
+                }
+            }
+        }
+    }
+}

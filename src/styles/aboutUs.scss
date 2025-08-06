@@ -1,0 +1,143 @@
+.about-us-page {
+    .story-section {
+        h1 {
+            margin-bottom: 100px;
+        }
+
+        .box {
+            box-shadow: 0 0 13px -1px rgba(0, 0, 0, .15);
+            padding: 0 10px 15px;
+            border-radius: 15px;
+            height: 100%;
+
+            .icon-container {
+                width: 155px;
+                height: 155px;
+                border-radius: 100%;
+                background-color: #00A69C;
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                top: -50px;
+
+                .icon {
+                    border: 3px solid white;
+                    border-radius: 100%;
+                    width: 130px;
+                    height: 130px;
+                }
+            }
+
+            .content-container {
+                padding-top: 120px;
+
+                h2 {
+                    font-size: 23px;
+                }
+            }
+
+        }
+    }
+
+    .core-values-section {
+        background-color: #DBF0EF;
+
+        .core-values-container {
+            box-shadow: 0 0 13px -1px rgba(0, 0, 0, .15);
+            border-radius: 10px;
+            margin-bottom: 20px;
+
+            .icon {
+                padding: 20px;
+                background-color: #00A69C;
+                border-radius: 10px 0 0 10px;
+                height: 100%;
+            }
+
+            .content {
+                padding: 20px;
+                background-color: white;
+                border-radius: 0px 10px 10px 0px;
+            }
+        }
+
+    }
+
+    .our-people-section {
+        .points-container {
+            padding: 30px 0;
+        }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .about-us-page {
+        .story-section {
+            .box-3 {
+                margin-top: 50px;
+            }
+
+            .box-4 {
+                margin-top: 50px;
+
+                .content-container {
+                    padding-top: 100px;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .about-us-page {
+        .story-section {
+            h1 {
+                margin-bottom: 75px;
+            }
+        }
+
+        .core-values-section {
+            .core-values-container {
+                .icon {
+                    border-radius: 10px 10px 0 0;
+                }
+
+                .content {
+                    border-radius: 0 0 10px 10px;
+                }
+            }
+        }
+
+        .our-people-section {
+            .points-container {
+                padding-bottom: 0;
+            }
+        }
+
+    }
+}
+
+/* For screen 480px to 575px */
+@media (max-width: 575.98px) {
+    .about-us-page {
+        .story-section {
+            .box-2 {
+                margin-top: 50px;
+            }
+
+            .box-3 {
+                margin-top: 100px;
+            }
+
+            .box-4 {
+                margin-top: 150px;
+            }
+        }
+
+        .core-values-section {
+            margin-top: 150px;
+        }
+    }
+}

@@ -1,0 +1,37 @@
+.custom-btn-primary {
+    background-color: #00A69C;
+    color: white;
+
+    &:hover {
+        background-color: white;
+        color: #00A69C;
+        border: 1px solid #00A69C;
+    }
+}
+
+.custom-btn-primary-outline {
+    border: 1px solid #00A69C;
+    background-color: white;
+    color: #00A69C;
+
+    &:hover {
+        background-color: #00A69C !important;
+        color: white !important;
+    }
+}
+
+.green-font {
+    color: #00A69C;
+}
+
+.gray-font {
+    color: #596E7F;
+}
+
+.bg-green {
+    background-color: #00A69C;
+}
+
+.subheading {
+    font-size: 20px !important;
+}

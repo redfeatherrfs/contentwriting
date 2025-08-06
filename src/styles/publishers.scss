@@ -1,0 +1,123 @@
+.publishers-page {
+    .craft-story-section {
+        background-color: #DBF0EF;
+
+        h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        p {
+            width: 50%;
+            margin-bottom: 30px;
+            text-transform: capitalize;
+        }
+
+        .content-container {
+            width: 70%;
+
+            h5 {
+                // text-transform: capitalize;
+                font-size: 18px;
+            }
+
+            .custom-btn-primary-outline{
+                background-color: #DBF0EF;
+            }
+        }
+    }
+
+    .reliability-section {
+        h2 {
+            font-size: 36px;
+        }
+
+        .main-container {
+            margin-top: 30px;
+
+            .tabs-section {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 20px;
+                max-width: 500px;
+
+                .tabs {
+                    display: flex;
+                    flex-direction: column;
+                    // margin-bottom: 20px;
+                    transition: all .5s linear;
+
+                    .tab-button {
+                        font-size: 18px;
+                        font-weight: bold;
+                        color: #596E7F;
+                        background: none;
+                        border: none;
+                        text-align: left;
+                        cursor: pointer;
+                        padding: 5px 0;
+                        transition: color 0.5s linear, border-color .5s linear;
+                        border-left: 2px solid #596E7F;
+                        padding-left: 15px;
+
+                        &.active {
+                            color: #00A69C;
+                            border-left-color: #00A69C;
+
+                        }
+
+                        &:not(.active) {
+                            margin-bottom: 20px;
+                        }
+                    }
+
+                    .tab-content {
+                        padding-left: 15px;
+                        border-left: 2px solid #00A69C;
+                        margin-bottom: 20px;
+                        transition: color 0.5s linear, border-color .5s linear, all .5s linear;
+
+                        .tab-description {
+                            font-size: 16px;
+                            line-height: 1.5;
+                            margin: 0;
+                        }
+                    }
+
+                    .custom-btn-primary-outline:hover {
+                        border: 1px solid white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .publishers-page {
+        .craft-story-section {
+            .content-container {
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .publishers-page {
+        .craft-story-section {
+            h2 {
+                font-size: 30px;
+            }
+        }
+        .reliability-section {
+            h2 {
+                font-size: 30px;
+            }
+        }
+    }
+}

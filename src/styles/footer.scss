@@ -1,0 +1,60 @@
+footer.footer {
+    background-color: #596E7F;
+
+    .social-icon {
+        color: white;
+        font-size: 20px;
+    }
+
+    p {
+        color: white;
+    }
+
+    .footer-link {
+        display: block;
+        color: white;
+        text-decoration: none;
+        transition: all .5s;
+
+        &:hover {
+            color: rgba(255, 255, 225, .5);
+        }
+    }
+}
+
+//Responsive CSS
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    footer.footer {
+        .page-links {
+            margin-top: 20px;
+        }
+    }
+}
+
+/* For screen 480px to 575px */
+@media (max-width: 575.98px) {
+    footer.footer {
+        .page-links {
+            .third-col {
+                margin-top: 10px;
+            }
+
+            h3{
+                font-size: 20px
+            }
+        }
+
+        .copyright {
+            p {
+                font-size: 12px;
+                text-align: center;
+            }
+        }
+
+        .footer-link {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+    }
+}

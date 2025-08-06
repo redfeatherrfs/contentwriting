@@ -1,0 +1,106 @@
+.common-carousel-section {
+    h2 {
+        font-size: 36px;
+    }
+
+    .main-container {
+        position: relative;
+
+        .slider-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 30px;
+            color: #00A69C;
+
+            &.slider-button-prev {
+                left: 80px;
+            }
+
+            &.slider-button-next {
+                right: 80px;
+            }
+        }
+
+        .slider-wrapper {
+            padding: 25px 20px;
+            width: 80%;
+
+            .slide {
+                box-shadow: 0 2px 20px 0 rgba(0, 0, 0, .25);
+                padding: 35px;
+                border-radius: 20px;
+                cursor: pointer;
+                height: 200px;
+
+                h4 {
+                    font-size: 17px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .common-carousel-section {
+        .main-container {
+            .slider-button {
+                &.slider-button-prev {
+                    left: 50px;
+                }
+
+                &.slider-button-next {
+                    right: 50px;
+                }
+            }
+
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .common-carousel-section {
+        .main-container {
+            .slider-wrapper {
+                .slide {
+                    height: 250px;
+                }
+            }
+        }
+    }
+
+}
+
+
+/* For screen 767px to 576px */
+@media (max-width: 767.98px) {
+    .common-carousel-section {
+        .main-container {
+            .slider-button {
+                display: none;
+            }
+        }
+    }
+}
+/* For screen 480px to 575px */
+@media (max-width: 575.98px) {
+    .common-carousel-section {
+        h2 {
+            font-size: 30px;
+        }
+
+        .main-container {
+            .slider-wrapper {
+                .slide {
+                    padding: 20px;
+                }
+            }
+        }
+    }
+}

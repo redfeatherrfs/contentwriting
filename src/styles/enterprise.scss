@@ -1,0 +1,202 @@
+.enterprise-page {
+    .craft-story-section {
+        // h2 {
+        //     // width: 55%;
+        //     // font-size: 36px;
+        //     // margin: 0 auto 30px;
+        // }
+
+        // p {
+        //     width: 60%;
+        //     margin: auto;
+        // }
+
+        h5 {
+            font-size: 18px;
+        }
+
+        .right-column {
+            background-color: #DBF0EF;
+            padding: 70px 0 70px 50px;
+
+            h2 {
+                width: 80%;
+            }
+
+            p {
+                // width: 55%;
+            }
+
+            .content-container {
+                width: 80%;
+
+                .custom-btn-primary-outline {
+                    background-color: #DBF0EF;
+                }
+            }
+        }
+
+        .left-column {
+            background-repeat: no-repeat;
+            background-position: right;
+            background-size: cover;
+            height: 100%;
+
+        }
+    }
+
+    // .reliability-section {
+    //     .right-column {
+    //         background-position: center;
+    //         background-repeat: no-repeat;
+    //         background-size: cover;
+    //         height: 100%;
+    //     }
+
+    //     .left-column {
+    //         background-color: #00A69C;
+    //         padding: 40px 0 20px 300px;
+    //         height: 100%;
+    //     }
+
+    //     h2 {
+    //         font-size: 36px;
+    //     }
+
+    //     .tabs-section {
+    //         display: flex;
+    //         flex-direction: column;
+    //         justify-content: center;
+    //         align-items: flex-start;
+    //         padding: 20px;
+    //         max-width: 500px;
+
+    //         .tabs {
+    //             display: flex;
+    //             flex-direction: column;
+    //             transition: all .5s linear;
+
+    //             .tab-button {
+    //                 font-size: 18px;
+    //                 font-weight: bold;
+    //                 color: rgba(255, 255, 255, .7);
+    //                 background: none;
+    //                 border: none;
+    //                 text-align: left;
+    //                 cursor: pointer;
+    //                 padding: 5px 0;
+    //                 transition: color 0.5s linear, border-color .5s linear;
+    //                 border-left: 2px solid rgba(255, 255, 255, .7);
+    //                 padding-left: 15px;
+
+    //                 &.active {
+    //                     color: white;
+    //                     border-left-color: white;
+
+    //                 }
+
+    //                 &:not(.active) {
+    //                     margin-bottom: 20px;
+    //                 }
+    //             }
+
+    //             .tab-content {
+    //                 padding-left: 15px;
+    //                 border-left: 2px solid white;
+    //                 margin-bottom: 20px;
+    //                 transition: color 0.5s linear, border-color .5s linear, all .5s linear;
+
+    //                 .tab-description {
+    //                     font-size: 16px;
+    //                     line-height: 1.5;
+    //                     margin: 0;
+    //                 }
+    //             }
+
+    //             .custom-btn-primary-outline:hover {
+    //                 border: 1px solid white;
+    //             }
+    //         }
+    //     }
+    // }
+
+    .amazing-content-section {
+        h3 {
+            font-size: 44px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 28px;
+            width: 85%;
+        }
+
+        .box {
+            background-color: #F5F4F4;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 10px 0 10px 10px;
+            border-radius: 5px;
+        }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .enterprise-page {
+        .craft-story-section {
+            .right-column {
+                h2 {
+                    width: 100%;
+                }
+
+                .content-container {
+                    width: 100%;
+                }
+            }
+        }
+
+        .amazing-content-section {
+            p {
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .enterprise-page {
+        .craft-story-section {
+            .right-column {
+                padding: 70px 50px;
+            }
+        }
+    }
+}
+
+/* For screen 576px to 767px */
+@media (max-width: 767.98px) {
+    .enterprise-page {
+        .craft-story-section {
+            .right-column {
+                padding: 30px 15px;
+            }
+        }
+
+        .amazing-content-section {
+            h3 {
+                font-size: 30px;
+            }
+
+            .custom-btn-group {
+                justify-content: space-around;
+
+                .btn-lg {
+                    font-size: 15px;
+                }
+            }
+        }
+    }
+}

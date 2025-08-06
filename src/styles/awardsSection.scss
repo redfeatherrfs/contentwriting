@@ -1,0 +1,117 @@
+.award-recognition-section {
+    .box {
+        box-shadow: 0 2px 20px 0 rgba(0, 0, 0, .25);
+        padding: 25px 15px 40px;
+        border-radius: 20px;
+        height: 100%;
+
+        // img {
+        //     margin-bottom: 20px;
+        // }
+    }
+
+    .box-1 {
+        // margin-right: 10px;
+
+        // img {
+        //     // margin-bottom: 60px;
+        // }
+    }
+
+    .box-2 {
+        // margin: 0 10px;
+
+        // img {
+        //     // margin-bottom: 63px;
+        // }
+    }
+
+    .box-3 {
+        // margin: 0 10px;
+
+        // img {
+        //     // margin-bottom: 55px;
+        // }
+    }
+
+    .box-4 {
+        // margin-left: 10px;
+
+        // img {
+        //     // margin-bottom: 31px;
+        // }
+    }
+}
+
+/* For screen 1200px to 1399px */
+@media (max-width: 1399.98px) {
+    .award-recognition-section {
+        // .box-2 {
+        //     img {
+        //         // margin-bottom: 39px;
+        //     }
+        // }
+
+        // .box-3 {
+        //     img {
+        //         // margin-bottom: 31px;
+        //     }
+        // }
+    }
+}
+
+/* For screen 992px to 1199px */
+@media (max-width: 1199.98px) {
+    .award-recognition-section {
+        .box {
+            p {
+                font-size: 15px;
+            }
+        }
+
+        // .box-1 {
+        //     margin-bottom: 30px;
+
+        //     img {
+        //         // margin-bottom: 36px;
+        //     }
+        // }
+
+        // .box-2 {
+        //     margin: 0 0 30px 10px;
+        // }
+
+        // .box-3 {
+        //     margin: 0 10px 0 0;
+
+        //     img {
+        //         // margin-bottom: 55px;
+        //     }
+        // }
+
+        // .box-4 {
+        //     margin: 0 0 0 10px;
+        // }
+    }
+}
+
+/* For screen 480px to 575px */
+@media (max-width: 575.98px) {
+    // .award-recognition-section {
+    //     .box-1 {
+    //         margin: 0 0 20px 0
+    //     }
+
+    //     .box-2 {
+    //         margin: 0 0 20px 0
+    //     }
+
+    //     .box-3 {
+    //         margin: 0 0 20px 0
+    //     }
+
+    //     .box-4 {
+    //         margin: 0 0 20px 0
+    //     }
+    // }
+}

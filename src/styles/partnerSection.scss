@@ -1,0 +1,22 @@
+.partner-section {
+    background-color: #DBF0EF;
+
+    .content {
+        p {
+            font-size: 17px;
+        }
+    }
+}
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .partner-section {
+        .content {
+            padding: 30px 0;
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+}

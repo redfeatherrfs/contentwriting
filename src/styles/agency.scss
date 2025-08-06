@@ -1,0 +1,108 @@
+.agency-page {
+    .craft-story-section {
+        background-color: #DBF0EF;
+
+        h2 {
+            // width: 55%;
+            font-size: 36px;
+            margin: 0 auto 30px;
+        }
+
+        p {
+            // width: 60%;
+            // margin: auto;
+        }
+
+        .custom-btn-primary-outline {
+            background-color: #DBF0EF;
+        }
+
+        h5 {
+            font-size: 18px;
+        }
+    }
+
+    .reliability-section {
+        background-color: #00A69C;
+
+        h3 {
+            font-size: 36px;
+        }
+
+        .main-container {
+            margin-top: 30px;
+
+            .tabs-section {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 20px;
+                max-width: 500px;
+                color: #ffffff;
+
+                .tabs {
+                    display: flex;
+                    flex-direction: column;
+                    margin-bottom: 20px;
+                    transition: all .5s linear;
+
+                    .tab-button {
+                        font-size: 18px;
+                        font-weight: bold;
+                        color: rgba(255, 255, 255, .7);
+                        background: none;
+                        border: none;
+                        text-align: left;
+                        cursor: pointer;
+                        padding: 5px 0;
+                        transition: color 0.5s linear, border-color .5s linear;
+                        border-left: 2px solid rgba(255, 255, 255, .7);
+                        padding-left: 15px;
+
+                        &.active {
+                            color: white;
+                            border-left-color: white;
+
+                        }
+
+                        &:not(.active) {
+                            margin-bottom: 20px;
+                        }
+                    }
+
+                    .tab-content {
+                        padding-left: 15px;
+                        border-left: 2px solid white;
+                        margin-bottom: 20px;
+                        transition: color 0.5s linear, border-color .5s linear, all .5s linear;
+
+                        .tab-description {
+                            font-size: 16px;
+                            line-height: 1.5;
+                            margin: 0;
+                        }
+                    }
+
+                    .custom-btn-primary-outline:hover {
+                        border: 1px solid white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+/* For screen 768px to 991px */
+@media (max-width: 991.98px) {
+    .agency-page {
+        .reliability-section {
+            .main-container {
+                .tabs-section {
+                    padding: 0;
+                }
+            }
+        }
+    }
+}
